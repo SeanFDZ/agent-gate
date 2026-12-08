@@ -740,9 +740,19 @@ Identity resolution happens once at gate initialization, not per-call.  Rate che
 
 **Why not just use Airia or Guardrails AI?**  They solve different problems.  Guardrails AI validates what an LLM *outputs* (content safety, PII filtering, hallucination detection) — it assumes the agent is already authorized to act.  Airia is an enterprise orchestration platform — it manages which agents run, routes requests between models, and provides governance dashboards.  Neither inspects individual tool calls against risk tiers before execution, neither provides vault-backed rollback that the agent can't reach, neither enforces operational tempo limits to prevent runaway loops, and neither binds identity context to every authorization decision for end-to-end attribution.  Agent Gate is the enforcement layer that sits inside the execution pipeline, not above it.
 
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984967.svg)](https://doi.org/10.5281/zenodo.24984967)
+
+If you use or reference Agent Gate, please cite it:
+
+> Lavigne, S. (2026).  Agent Gate.  Zenodo.  https://doi.org/10.5281/zenodo.24984967
+
+That DOI always points to the latest archived version.  Each release also has its own DOI, listed on the Zenodo record.  Agent Gate has been developed in the open in this repository since February 2026, and Zenodo archiving began with v0.4.2.
+
 ## License
 
-Apache 2.0
+Apache 2.0.  See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Author
 
