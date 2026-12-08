@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Agent Gate"
+abstract: "Execution authority layer for AI agents.  Intercepts structured tool calls before execution and enforces policy-based authorization, with vault-backed rollback, rate limiting, identity binding, and a tamper-evident audit log."
+authors:
+  - family-names: "Lavigne"
+    given-names: "Sean"
+    affiliation: "Falling Data Zone LLC"
+license: Apache-2.0
+repository-code: "https://github.com/SeanFDZ/agent-gate"
+url: "https://github.com/SeanFDZ/agent-gate"
+version: "0.4.2"
+date-released: "2026-12-08"
+keywords:
+  - "AI agents"
+  - "execution authority"
+  - "policy enforcement"
+  - "pre-execution authorization"
+  - "Model Context Protocol"
+  - "AI governance"
